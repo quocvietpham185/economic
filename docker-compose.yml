@@ -1,0 +1,9 @@
+services:
+  marketarena:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: marketarena:latest
+    ports:
+      - "8080:80"
+    restart: unless-stopped

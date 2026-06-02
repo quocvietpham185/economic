@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-viet-dark-bg text-zinc-100 antialiased font-sans overflow-x-hidden;
+  }
+}
+
+/* Custom animated background elements */
+.bg-glow-radial {
+  background: radial-gradient(circle at 50% 50%, rgba(226, 26, 34, 0.08) 0%, transparent 60%);
+}
+
+.bg-arena-grid {
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    radial-gradient(circle at 80% 12%, rgba(255, 208, 0, 0.11), transparent 26%),
+    radial-gradient(circle at 10% 36%, rgba(226, 26, 34, 0.12), transparent 28%),
+    #07080b;
+  background-size: 48px 48px, 48px 48px, auto, auto, auto;
+  mask-image: linear-gradient(to bottom, black 0%, black 72%, transparent 100%);
+}
+
+.animate-spin-slow {
+  animation: spin 16s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
